@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6 ("Cat hotel review, one line, no mercy", $2, free, deadline 2 Dec 2026 01:25 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 159 characters.
+
+Entry (110 chars): "The room service brought food I did not order, then watched me eat it. I am leaving a hairball in the minibar."
+
+Approach: one-star review in the cat's voice, feline indignation at being watched while eating, revenge is specific (hairball in the minibar). Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner B, draft score 79/100, fix applied (cut "as my review").
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate, writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
